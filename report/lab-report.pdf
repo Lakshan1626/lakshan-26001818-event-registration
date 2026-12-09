@@ -6,48 +6,67 @@ endobj
 << /Type /Pages /Kids [3 0 R] /Count 1 >>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
 endobj
 4 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
 5 0 obj
-<< /Length 2249 >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 4077 >>
 stream
-BT /F1 22 Tf 1 0 0 1 56 736 Tm (Experiment 09 - Event Registration Website) Tj ET
-BT /F1 11 Tf 1 0 0 1 56 698 Tm (Name: Lakshan) Tj ET
-BT /F1 14 Tf 1 0 0 1 56 680 Tm (Aim) Tj ET
-BT /F1 10 Tf 1 0 0 1 56 654 Tm (Design and develop a responsive event registration web application. The assignment names Figma as) Tj ET
-BT /F1 10 Tf 1 0 0 1 56 636 Tm (the design tool. The provided screenshot did not include its sample image or filled requirement) Tj ET
-BT /F1 10 Tf 1 0 0 1 56 618 Tm (details, so a complete conference RSVP concept was created from the visible aim.) Tj ET
-BT /F1 14 Tf 1 0 0 1 56 600 Tm (Project overview) Tj ET
-BT /F1 10 Tf 1 0 0 1 56 574 Tm (Gather 2027 is a two-day creative gathering concept in Colombo for students and curious makers.) Tj ET
-BT /F1 10 Tf 1 0 0 1 56 556 Tm (The page includes an event overview, program highlights, event logistics, and a registration form.) Tj ET
-BT /F1 14 Tf 1 0 0 1 56 538 Tm (Implementation) Tj ET
-BT /F1 10 Tf 1 0 0 1 56 512 Tm (- HTML provides semantic page sections and accessible form labels.) Tj ET
-BT /F1 10 Tf 1 0 0 1 56 494 Tm (- CSS provides the responsive visual system, layouts, and an original abstract hero illustration.) Tj ET
-BT /F1 10 Tf 1 0 0 1 56 476 Tm (- JavaScript validates the RSVP form and displays an inline confirmation.) Tj ET
-BT /F1 10 Tf 1 0 0 1 56 458 Tm (- The form is a front-end demo: it does not transmit or store submitted personal information.) Tj ET
-BT /F1 10 Tf 1 0 0 1 56 440 Tm (- Design palette: warm paper, charcoal, persimmon, sage, lavender, peach, and pale yellow.) Tj ET
-BT /F1 10 Tf 1 0 0 1 56 422 Tm (- Typography: Manrope display, DM Sans body, and DM Mono labels, with system fallbacks.) Tj ET
-BT /F1 14 Tf 1 0 0 1 56 404 Tm (Files) Tj ET
-BT /F1 10 Tf 1 0 0 1 56 378 Tm (index.html, assets/style.css, assets/app.js, design/figma-brief.md) Tj ET
-BT /F1 14 Tf 1 0 0 1 56 360 Tm (Deployment) Tj ET
-BT /F1 10 Tf 1 0 0 1 56 334 Tm (The website is published through GitHub Pages. The Figma connection was requested but was not) Tj ET
-BT /F1 10 Tf 1 0 0 1 56 316 Tm (active at report preparation time; the included brief records the design direction, not a Figma file.) Tj ET
-BT /F1 10 Tf 1 0 0 1 56 288 Tm (Prepared by Lakshan | Experiment 09) Tj ET
+BT /F2 9 Tf 0.467 0.490 0.463 rg 1 0 0 1 56 794 Tm (EXPERIMENT 09) Tj ET
+BT /F2 23 Tf 0.114 0.129 0.122 rg 1 0 0 1 56 763 Tm (Event Day Registration) Tj ET
+BT /F1 8 Tf 0.408 0.431 0.412 rg 1 0 0 1 56 744 Tm (Responsive web application - Prepared by Lakshan - 10 December 2026) Tj ET
+0.859 0.910 0.867 rg 50 682 495 48 re f
+BT /F2 9 Tf 0.145 0.200 0.169 rg 1 0 0 1 63 713 Tm (AIM) Tj ET
+BT /F1 9 Tf 0.204 0.227 0.208 rg 1 0 0 1 63 698 Tm (Design and develop an event registration webpage with a structured proposal form,) Tj ET
+BT /F1 9 Tf 0.204 0.227 0.208 rg 1 0 0 1 63 685 Tm (inspired by the supplied course reference repository.) Tj ET
+BT /F2 10 Tf 0.145 0.200 0.169 rg 1 0 0 1 56 662 Tm (REFERENCE USED) Tj ET
+BT /F1 9 Tf 0.204 0.227 0.208 rg 1 0 0 1 56 647 Tm (selvasachein/Event_Day_Registration - https://github.com/selvasachein/Event_Day_Registration. The) Tj ET
+BT /F1 9 Tf 0.204 0.227 0.208 rg 1 0 0 1 56 634 Tm (form structure follows its event title/type, schedule, capacity, department, coordinator, resource) Tj ET
+BT /F1 9 Tf 0.204 0.227 0.208 rg 1 0 0 1 56 621 Tm (person, description, SDG mapping, volunteer, and conditional logistics fields. The page uses a new) Tj ET
+BT /F1 9 Tf 0.204 0.227 0.208 rg 1 0 0 1 56 608 Tm (visual design.) Tj ET
+BT /F2 10 Tf 0.145 0.200 0.169 rg 1 0 0 1 56 591 Tm (IMPLEMENTATION) Tj ET
+BT /F1 9 Tf 0.204 0.227 0.208 rg 1 0 0 1 56 576 Tm (Gather is a responsive single-page event proposal interface. It organizes the form into Event) Tj ET
+BT /F1 9 Tf 0.204 0.227 0.208 rg 1 0 0 1 56 563 Tm (details, People involved, and Additional arrangements. Native browser validation checks required) Tj ET
+BT /F1 9 Tf 0.204 0.227 0.208 rg 1 0 0 1 56 550 Tm (fields; selecting Yes for remuneration or transport reveals the relevant optional inputs. A status) Tj ET
+BT /F1 9 Tf 0.204 0.227 0.208 rg 1 0 0 1 56 537 Tm (message confirms the demo submission.) Tj ET
+BT /F2 10 Tf 0.145 0.200 0.169 rg 1 0 0 1 56 520 Tm (DESIGN) Tj ET
+BT /F1 9 Tf 0.204 0.227 0.208 rg 1 0 0 1 56 505 Tm (The visual system uses warm paper, charcoal, persimmon, sage, lavender, peach, and yellow with) Tj ET
+BT /F1 9 Tf 0.204 0.227 0.208 rg 1 0 0 1 56 492 Tm (Manrope, DM Sans, and DM Mono typography. The layout includes an overview, preparation cards, a) Tj ET
+BT /F1 9 Tf 0.204 0.227 0.208 rg 1 0 0 1 56 479 Tm (checklist, and the registration form, with a stacked mobile layout.) Tj ET
+BT /F2 10 Tf 0.145 0.200 0.169 rg 1 0 0 1 56 462 Tm (PRIVACY AND SCOPE) Tj ET
+BT /F1 9 Tf 0.204 0.227 0.208 rg 1 0 0 1 56 447 Tm (This front-end demonstration does not send or store form entries. The reference repository EmailJS) Tj ET
+BT /F1 9 Tf 0.204 0.227 0.208 rg 1 0 0 1 56 434 Tm (credentials, external Drive and WhatsApp links, and campus logos were not reused because they are) Tj ET
+BT /F1 9 Tf 0.204 0.227 0.208 rg 1 0 0 1 56 421 Tm (not configured for this project. Figma integration was unavailable, so the repository contains a) Tj ET
+BT /F1 9 Tf 0.204 0.227 0.208 rg 1 0 0 1 56 408 Tm (design brief rather than an actual Figma file.) Tj ET
+BT /F2 10 Tf 0.145 0.200 0.169 rg 1 0 0 1 56 391 Tm (DELIVERABLES) Tj ET
+0.969 0.965 0.945 rg 50 331 495 50 re f
+BT /F2 8 Tf 0.408 0.431 0.412 rg 1 0 0 1 62 362 Tm (REPOSITORY) Tj ET
+BT /F1 8 Tf 0.204 0.227 0.208 rg 1 0 0 1 153 362 Tm (https://github.com/Lakshan1626/lakshan-26001818-event-registration) Tj ET
+BT /F2 8 Tf 0.408 0.431 0.412 rg 1 0 0 1 62 344 Tm (WEBSITE) Tj ET
+BT /F1 8 Tf 0.204 0.227 0.208 rg 1 0 0 1 153 344 Tm (https://lakshan1626.github.io/lakshan-26001818-event-registration/) Tj ET
+BT /F1 8 Tf 0.333 0.365 0.337 rg 1 0 0 1 56 316 Tm (Submission note: The assignment screenshot had blank Project Requirement fields and a broken sample image; the) Tj ET
+BT /F1 8 Tf 0.333 0.365 0.337 rg 1 0 0 1 56 305 Tm (implementation follows the matching course reference repository above.) Tj ET
+0.867 0.863 0.827 RG 0.6 w 56 43 m 539.28 43 l S
+BT /F1 7 Tf 0.467 0.490 0.463 rg 1 0 0 1 56 30 Tm (GATHER / EVENT DAY REGISTRATION) Tj ET
+BT /F1 7 Tf 0.467 0.490 0.463 rg 1 0 0 1 475.28 30 Tm (EXPERIMENT 09) Tj ET
 endstream
 endobj
 xref
-0 6
+0 7
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
 0000000115 00000 n 
-0000000241 00000 n 
-0000000311 00000 n 
+0000000257 00000 n 
+0000000327 00000 n 
+0000000402 00000 n 
 trailer
-<< /Size 6 /Root 1 0 R >>
+<< /Size 7 /Root 1 0 R /Info << /Title (Experiment 09 - Event Day Registration Lab Report) /Author (Lakshan) >> >>
 startxref
-2611
+4531
 %%EOF
